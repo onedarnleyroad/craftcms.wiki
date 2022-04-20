@@ -1,11 +1,6 @@
-Welcome to the craftcms wiki!
+Welcome to the **onedarnleyroad/craftcms** wiki!
 
-Things to maybe document:
+This package has been written for our own use at [One Darnley Road](https://www.onedarnleyroad.com/), but we hope that it is also a valuable contribution to the Craft community.
 
-- Relationship with DDEV
-- `.env` walkthrough
-- `config/general.php` walkthrough
-- configuring mail adapter by environment
-- Recommendations on using craft-scripts
-- coding best practices
-- working with webpack 
+We plan on using the Wiki to document variations, tricks, integrations and other nuggets to help you get the most out of these incredible development tools.
+
