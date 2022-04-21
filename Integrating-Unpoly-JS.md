@@ -236,7 +236,7 @@ Then in Twig we use this code snippet instead of the one above:
 {% endhtml %}
 ```
 
-### 5. Ensure our "Edit this page" is always refreshed
+## 5. Ensure our "Edit this page" is always refreshed
 
 Inside `templates/_layouts/base.twig`, wrap the link in the following div:
 
