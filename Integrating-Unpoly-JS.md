@@ -44,7 +44,7 @@ Then inside `src/pcss/components/index.pcss` add the following:
 
 Create the folder `src/js/parts/unpoly/` and in it create 3 files:
 
-### File 1: `src/js/parts/unpoly/index.js`:
+**File 1: `src/js/parts/unpoly/index.js`:**
 
 ```js
 import "unpoly";
@@ -52,7 +52,7 @@ import "./config";
 import "./events";
 ```
 
-### File 2: `src/js/parts/unpoly/config.js`:
+**File 2: `src/js/parts/unpoly/config.js`:**
 
 ```js
 /**
@@ -96,7 +96,7 @@ up.link.config.preloadSelectors.push(...yesSelectors);
 up.link.config.noPreloadSelectors.push(...noSelectors);
 ```
 
-### File 3: `src/js/parts/unpoly/events.js`:
+**File 3: `src/js/parts/unpoly/events.js`:**
 
 ```js
 /**
