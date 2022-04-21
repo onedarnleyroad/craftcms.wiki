@@ -15,13 +15,13 @@ To accomplish this, broadly these things need to happen:
 
 ***
 
-## 1. Install Package
+## Step 1. Install Package
 
 ```bash
 npm install unpoly --save
 ```
 
-## 2. Add CSS
+## Step 2. Add CSS
 
 We must ensure that Unpoly's own CSS, plus our custom styles, are bundled into our final `app.css`.
 
@@ -40,7 +40,7 @@ Then inside `src/pcss/components/index.pcss` add the following:
 @import "unpoly.pcss";
 ```
 
-## 3. Add JS
+## Step 3. Add JS
 
 Create the folder `src/js/parts/unpoly/` and in it create 3 files:
 
@@ -201,7 +201,7 @@ up.on('click', '[up-inlinemodal]', function(event, link) {
 
 ```
 
-## 4. Add build version to twig
+## Step 4. Add build version to twig
 
 One option is to use the CSS hash as a a value to watch for changes:
 
@@ -236,7 +236,7 @@ Then in Twig we use this code snippet instead of the one above:
 {% endhtml %}
 ```
 
-## 5. Ensure our "Edit this page" is always refreshed
+## Step 5. Ensure our "Edit this page" is always refreshed
 
 Inside `templates/_layouts/base.twig`, wrap the link in the following div:
 
