@@ -201,6 +201,12 @@ up.on('click', '[up-inlinemodal]', function(event, link) {
 
 ```
 
+Finally inside `src/js/app.js` include the following:
+
+```
+import "@js/parts/unpoly";
+```
+
 ## Step 4. Add build version to twig
 
 One option is to use the CSS hash as a a value to watch for changes:
