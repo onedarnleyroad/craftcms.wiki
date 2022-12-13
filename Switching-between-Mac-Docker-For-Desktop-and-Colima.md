@@ -1,6 +1,18 @@
 On March 10, 2022, [DDEV](https://ddev.com/) version [v1.19.0](https://github.com/drud/ddev/releases/tag/v1.19.0) brought [Colima](https://github.com/abiosoft/colima) support. [It's supposed to be a lot faster](https://ddev.com/ddev-local/docker-desktop-and-colima-benchmarking-on-macos/).
 
-This is an abbreviated guide of the steps involved in running Colima alongside Docker For Desktop. Since Colima relies on the CLI for usage, as is DDEV of course, running this setup requires the rinse-and-repeat of a few recipes of commands.
+This is an abbreviated guide of the steps involved in running Colima alongside Docker For Desktop. Since Colima relies on the CLI for usage, as does DDEV of course, running this setup requires the rinse-and-repeat of a few recipes of commands.
+
+## Running Colima on a DDEV project for the first time
+
+It is recommended to use Mutagen when running Colima; to run Mutagen with a Craft website, [you must configure the `upload_dir`](https://ddev.readthedocs.io/en/latest/users/install/performance/#mutagen-and-user-generated-uploads) to point to any of Craft's locally-stored volumes*.
+
+Edit `.ddev/config.yaml` and change `upload_dir` to point to any local Craft volume filesystems for the project, e.g.:
+
+```
+upload_dir: web/volumes
+```
+
+\* See also: https://github.com/drud/ddev/issues/4190#issuecomment-1347633438
 
 ## Switching from Docker For Desktop to Colima
 
@@ -48,14 +60,45 @@ Shut down Colima, which by default changes cocker's context automatically back t
 colima stop
 ```
 
-## Determining which context docker is running:
+## Miscellaneous Commands
+
+Determining which context docker is running:
 
 ```
 docker context show
 ```
 
-## Required Reading:
+Switching to Docker For Desktop:
+
+```
+docker context use default
+```
+
+Switch to Colima:
+
+```
+docker context use colima
+```
+
+Globally disabling mutagen:
+
+```
+ddev mutagen reset && ddev config global --mutagen-enabled=false
+```
+
+Globally enabling mutagen:
+
+```
+ddev config global --mutagen-enabled
+```
+
+
+## Required Reading
 
 * [DDEV Docker Installation instructions for MacOS](https://ddev.readthedocs.io/en/stable/users/install/docker-installation/#macos)
 * [Replacing Docker Desktop for Mac with Colima for use with DDEV - first impressions](https://www.drupaleasy.com/blogs/ultimike/2022/05/replacing-docker-desktop-mac-colima-use-ddev-first-impressions)
 
+## Additional Resources
+
+* [More about Mutagen](https://ddev.readthedocs.io/en/latest/users/install/performance/#filesystem-performance)
+* [What to Do When Docker on the Mac Runs Out of Space](https://rmoff.net/2019/01/09/what-to-do-when-docker-on-the-mac-runs-out-of-space/)
