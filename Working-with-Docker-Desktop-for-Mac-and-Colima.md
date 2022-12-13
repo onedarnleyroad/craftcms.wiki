@@ -1,6 +1,6 @@
 On March 10, 2022, [DDEV](https://ddev.com/) version [v1.19.0](https://github.com/drud/ddev/releases/tag/v1.19.0) brought [Colima](https://github.com/abiosoft/colima) support. [It's supposed to be a lot faster](https://ddev.com/ddev-local/docker-desktop-and-colima-benchmarking-on-macos/).
 
-This is an abbreviated guide of the steps involved in running Colima alongside Docker For Desktop. Since Colima relies on the CLI for usage, as does DDEV of course, running this setup requires the rinse-and-repeat of a few recipes of commands.
+This is an abbreviated guide of the steps involved in running Colima alongside Docker Desktop for Mac. Since Colima relies on the CLI for usage, as does DDEV of course, running this setup requires the rinse-and-repeat of a few recipes of commands.
 
 ## Running Colima on a DDEV project for the first time
 
@@ -14,7 +14,7 @@ upload_dir: web/volumes
 
 \* See also: https://github.com/drud/ddev/issues/4190#issuecomment-1347633438
 
-## Switching from Docker For Desktop to Colima
+## Switching from Docker Desktop for Mac to Colima
 
 Begin by getting a snapshot of the database:
 
@@ -40,7 +40,7 @@ And finally restore the database:
 ddev snapshot restore --latest
 ```
 
-## Switching from Colima to Docker For Desktop
+## Switching from Colima to Docker Desktop for Mac
 
 Begin by getting a snapshot of the database:
 
@@ -68,7 +68,7 @@ Determining which context docker is running:
 docker context show
 ```
 
-Switching to Docker For Desktop:
+Switching to Docker Desktop for Mac:
 
 ```
 docker context use default
