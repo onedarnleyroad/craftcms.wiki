@@ -1,0 +1,61 @@
+On March 10, 2022, [DDEV](https://ddev.com/) version [v1.19.0](https://github.com/drud/ddev/releases/tag/v1.19.0) brought [Colima](https://github.com/abiosoft/colima) support. [It's supposed to be a lot faster](https://ddev.com/ddev-local/docker-desktop-and-colima-benchmarking-on-macos/).
+
+This is an abbreviated guide of the steps involved in running Colima alongside Docker For Desktop. Since Colima relies on the CLI for usage, as is DDEV of course, running this setup requires the rinse-and-repeat of a few recipes of commands.
+
+## Switching from Docker For Desktop to Colima
+
+Begin by getting a snapshot of the database:
+
+```
+ddev snapshot
+```
+
+Power off DDEV before changing contexts:
+
+```
+ddev poweroff
+```
+
+Start Colima, which by default changes docker's context automatically to itself:
+
+```
+colima start
+```
+
+And finally restore the database:
+
+```
+ddev snapshot restore --latest
+```
+
+## Switching from Colima to Docker For Desktop
+
+Begin by getting a snapshot of the database:
+
+```
+ddev snapshot
+```
+
+Power off DDEV before changing contexts:
+
+```
+ddev poweroff
+```
+
+Shut down Colima, which by default changes cocker's context automatically back to `default` (aka Docker):
+
+```
+colima stop
+```
+
+## Determining which context docker is running:
+
+```
+docker context show
+```
+
+## Required Reading:
+
+* [DDEV Docker Installation instructions for MacOS](https://ddev.readthedocs.io/en/stable/users/install/docker-installation/#macos)
+* [Replacing Docker Desktop for Mac with Colima for use with DDEV - first impressions](https://www.drupaleasy.com/blogs/ultimike/2022/05/replacing-docker-desktop-mac-colima-use-ddev-first-impressions)
+
