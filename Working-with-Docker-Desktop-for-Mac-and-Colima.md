@@ -4,11 +4,13 @@ This is an abbreviated guide of the steps involved in running Colima alongside D
 
 ## Starting Colima
 
-When starting Colima for the first time, you'll want to specify the default settings for the next time Colima starts. Feel free to tweak these to your liking; this configuration allocates storage & memory amounts far greater than [DDEV's recommendations](https://ddev.readthedocs.io/en/latest/users/install/docker-installation/#colima):
+When starting Colima for the first time, you'll want to specify the default settings for when Colima starts. Feel free to tweak these to your liking; this configuration allocates storage & memory amounts far greater than [DDEV's recommendations](https://ddev.readthedocs.io/en/latest/users/install/docker-installation/#colima):
 
 ```
 colima start --cpu 4 --memory 8 --disk 320 --dns=1.1.1.1
 ```
+
+[NOTE: disk size cannot be changed after the VM is created.](https://github.com/abiosoft/colima#customizing-the-vm)
 
 ## Running Colima on a DDEV project for the first time
 
