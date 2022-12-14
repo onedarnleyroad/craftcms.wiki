@@ -2,6 +2,14 @@ On March 10, 2022, [DDEV](https://ddev.com/) version [v1.19.0](https://github.co
 
 This is an abbreviated guide of the steps involved in running Colima alongside Docker Desktop for Mac. Since Colima relies on the CLI for usage, as does DDEV of course, running this setup requires the rinse-and-repeat of a few recipes of commands.
 
+## Starting Colima
+
+When starting Colima for the first time, you'll want to specify the default settings for the next time Colima starts. Feel free to tweak these to your liking; this configuration allocates storage & memory amounts far greater than [DDEV's recommendations](https://ddev.readthedocs.io/en/latest/users/install/docker-installation/#colima):
+
+```
+colima start --cpu 4 --memory 8 --disk 320 --dns=1.1.1.1
+```
+
 ## Running Colima on a DDEV project for the first time
 
 It is recommended to use Mutagen when running Colima; to run Mutagen with a Craft website, [you must configure the `upload_dir`](https://ddev.readthedocs.io/en/latest/users/install/performance/#mutagen-and-user-generated-uploads) to point to any of Craft's locally-stored volumes*.
