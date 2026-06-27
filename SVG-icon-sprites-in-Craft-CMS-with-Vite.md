@@ -1,5 +1,3 @@
-# SVG icon sprites in Craft CMS with Vite
-
 A guide to handling SVG icons as **build-time sprite sheets** in a Craft CMS + Vite project: individual `.svg` files are combined into one (or more) `<svg>` sprite(s), each emitted with a content-hashed filename and registered in Vite's manifest. Twig templates reference an icon by symbol id, and [nystudio107's Craft Vite plugin](https://nystudio107.com/docs/vite/) resolves the hashed URL.
 
 It uses **[`@onedarnleyroad/vite-plugin-svg-sprite`](https://github.com/onedarnleyroad/vite-plugin-svg-sprite)** ([npm](https://www.npmjs.com/package/@onedarnleyroad/vite-plugin-svg-sprite)) — a zero-dependency, build-only Vite plugin built for exactly this server-rendered, manifest-driven workflow.
